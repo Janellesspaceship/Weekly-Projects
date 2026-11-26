@@ -1,0 +1,14 @@
+[
+  {"category": "General Knowledge", "question": "What is the capital of Kenya?", "choices": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"], "answer": "B"},
+  {"category": "General Knowledge", "question": "Which planet is known as the Red Planet?", "choices": ["Venus", "Jupiter", "Mars", "Mercury"], "answer": "C"},
+  {"category": "General Knowledge", "question": "What is the largest ocean on Earth?", "choices": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": "D"},
+  {"category": "General Knowledge", "question": "How many continents are there?", "choices": ["Seven", "Six", "Five", "Eight"], "answer": "A"},
+  {"category": "Math", "question": "What is 12 x 8?", "choices": ["96", "88", "108", "86"], "answer": "A"},
+  {"category": "Math", "question": "What is the square root of 144?", "choices": ["14", "11", "12", "13"], "answer": "C"},
+  {"category": "Math", "question": "What is 15% of 200?", "choices": ["20", "25", "30", "35"], "answer": "C"},
+  {"category": "Math", "question": "Which of these is a prime number?", "choices": ["21", "27", "33", "29"], "answer": "D"},
+  {"category": "History", "question": "In which year did Kenya gain independence?", "choices": ["1957", "1963", "1960", "1970"], "answer": "B"},
+  {"category": "History", "question": "Who was the first President of Kenya?", "choices": ["Daniel arap Moi", "Mwai Kibaki", "Jomo Kenyatta", "Uhuru Kenyatta"], "answer": "C"},
+  {"category": "History", "question": "In which year did World War II end?", "choices": ["1943", "1945", "1950", "1939"], "answer": "B"},
+  {"category": "History", "question": "Which ancient civilization built the pyramids of Giza?", "choices": ["Egyptians", "Romans", "Greeks", "Mayans"], "answer": "A"}
+]
